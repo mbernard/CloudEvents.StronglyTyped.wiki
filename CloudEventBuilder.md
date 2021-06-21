@@ -2,6 +2,6 @@
 
 # Usage
 ```csharp
-var ce = new CloudEventBuilder<UserCreatedRecordDataContract>(userCreatedDataContract)
+var ce = new CloudEventBuilder<UserCreated>(userCreated)
              .Build();
 ```
