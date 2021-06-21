@@ -12,7 +12,9 @@ CloudEvent ce = new CloudEvent<UserCreated>(new UserCreated());
 
 
 # Cast to a different type
-`CloudEvent<T>` also supports strong casting to a different type. However, beware that using this feature can cause runtime errors as there no way for the compiler to determine if the types are compatible at compile time. Use at your own risk.
+`CloudEvent<T>` also supports strong casting to a different type. 
+
+> Beware that using this feature can cause runtime errors as there no way for the compiler to determine if the types are compatible at compile time. Use at your own risk.
 
 ## To a more abstract type
 
