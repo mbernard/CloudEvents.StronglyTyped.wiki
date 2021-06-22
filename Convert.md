@@ -10,6 +10,16 @@ string s = new NonEmptyString("SomeValue");
 CloudEvent ce = new CloudEvent<UserCreated>(new UserCreated());
 ```
 
+It's also possible to implicitly cast those objects to their more "type-safe" version. However, beware that these implicit casts will perform validation of the parameters being passed in and might throw an exception in case they are invalid.
+
+```csharp
+NonEmptyString s = "test";
+NonEmtpyString s2 = ""; // Throws an exception
+
+var ce = new CloudEvent(CloudEventsSpecVersion.Default) { Data = new UserCreated };
+CloudEvent<UserCreated> ceTyped = ce;
+```
+
 
 # Cast to a different type
 `CloudEvent<T>` also supports strong casting to a different type. 
