@@ -13,8 +13,9 @@ The library also provides multiple utils to manipulate, transform and create Clo
 
 # Features
 * Simplifed CloudEvent creation
+
 # In a nutshell
 
-## TODO image here
+![cloudevents layers](https://blog.miguelbernard.com/_next/image?url=https%3A%2F%2Fcms.miguelbernard.com%2Fcontent%2Fimages%2F2021%2F07%2FCloudEvents-Layers-1.png&w=3120&q=75)
 
 
